@@ -1,15 +1,15 @@
 {
     "schemaVersion":  2,
-    "sequence":  18,
-    "issuedAt":  1797601627269,
-    "expiresAt":  1805377627269,
+    "sequence":  19,
+    "issuedAt":  1797604503145,
+    "expiresAt":  1805380503149,
     "channel":  "stable",
     "keyId":  "release-p256-2026-01",
     "version":  "1.1.24",
     "downloadUrl":  "https://github.com/XNRLDownload/Releases/releases/latest/download/publish.zip",
     "sha256":  "fffa83ed2a93a056214d25bba24e70d84154bd809e19897cadbdd44d18d2b51c",
     "signature":  "829MZlLu654ZnxQPGyvUnIr9RHcGyerbsq6URswH552NUIGmiVcmO8gwLecZihcvMVRm8sRMn1vck//NoH9D/g==",
-    "signatureV2":  "35gbrdIaqBjkvLuyLZ6184f0gqfNkbZ25ZuouddQJ46P9kPBF7pEeqBvYfM906eaFbYKPBUXNOvuRSbSHX6dMA==",
+    "signatureV2":  "3O76COIAshBuaJYxlSM3MTyRytV3mTiEc4yOPI9Md/tZ81JYRtLRsD/cUO412VWA5dRdUVAZQjeeUhSYsiRIKA==",
     "changelog":  "XNRL 1.1.24: rebuilt Network Tuner with a free speed test and automatic fastest DNS, a new Devices page with an on-screen DPI notice, Overclocking and Autopilot in the Engines, rebuilt Tune, one Game Mode screen, and many fixes.",
     "history":  [
                     {
@@ -38,22 +38,8 @@
                         "version":  "1.1.23",
                         "date":  "2026-12-18",
                         "changes":  [
-                                        "Rebuilt Network Tuner: an Overview with live ping, a free speed test and a free automatic DNS race that moves you to the fastest servers by itself, Wi-Fi off while on cable, and six fitted presets (Essentials is free).",
-                                        "New Tools \u003e Devices page: mice, keyboards, controllers and headsets in one place, with lighting, key remapping, VIA/Vial keymaps, tests, and Pro mouse button remapping per game.",
-                                        "Overclocking and Autopilot now run from the Engines page, and CPU and GPU Tune are rebuilt with 3D stability checks, an Efficiency mode and laptop profiles that leave battery settings alone.",
-                                        "Memory Center is part of the Memory engine, with automatic page-file care and your memory\u0027s channels shown.",
-                                        "One Game Mode screen that shows which apps freeze, up to 4 games in the sidebar, a smaller tray menu with Windows\u0027 power actions, and Game Mode on Free through Startup Manager\u0027s Recommended preset.",
-                                        "Process Lab, Game Compressor and Server Booster lock only their Pro action buttons instead of the whole page, and Process Lab and Server Booster open again.",
-                                        "New tweak: Stop Timers Waking The PC. Two tweaks linked to blue screens (0x119, 0x7B) are removed and undone automatically, and restore points are checked before they count.",
-                                        "Fixes for Scheduler \u0026 IRQ Lab presets, Crosshair Overlay on non-game apps, BIOS Tuner search, Apps \u0026 updates finding winget, and session renewals.",
-                                        "Your mouse DPI shows on screen when you press its DPI button, even with XNRL minimized, and the Devices page follows it within a second (Razer and Logitech).",
-                                        "Game key lock now tells you to press a locked key twice quickly, on the Engines page and in a small notice in game, and it no longer holds keys when no game is open.",
-                                        "The corner activation box opens by itself only while XNRL is not in front, and Discord shows your game with XNRL and a Try XNRL Utility button.",
-                                        "Debloat: Uninstaller \u0026 Leftovers has the same search, scrolling card and groups as Customize, names the reason when an app stays installed, removes OneDrive and Clipchamp more reliably, and Background Bloat Guard is back in a Pro tools row. Warning panels are no longer red.",
-                                        "Change history opens NVIDIA Driver Studio presets correctly, and Home reviews are open from your first launch.",
-                                        "Setup\u0027s button now reads Redownload: it closes XNRL for you and installs again when an install stops because XNRL is still running.",
-                                        "Game Compressor finds Roblox (also Bloxstrap and Fishstrap) and Epic games outside the default folder, such as Fortnite in your user folder.",
-                                        "Reap Mode no longer ends Windows Explorer, so the taskbar stays and File Explorer windows stay open when a game starts, and the top notice sits just under the title bar."
+                                        "v1.1.23 had a download issue and was replaced by v1.1.24.",
+                                        "Everything that was in v1.1.23 is in v1.1.24."
                                     ]
                     },
                     {
@@ -412,6 +398,6 @@
                     },
     "release":  {
                     "keyId":  "release-p256-2026-01",
-                    "signature":  "dB2qLxpda1IVJdM+bUQKuQLCImxDVHniGfMBAHEYJ3n9DKpmHkPjCPQXYfun3CSda9fK9mKAal4qyylemgHNAA=="
+                    "signature":  "+opq2WLAKye0h9zVQVvw3YjFjkJxmy9Cl6/udreq4iFdcSlOCLmBYdQEoJ2Yaxbfgj8L4d+Cz6EHxgqfwfKRiw=="
                 }
 }
