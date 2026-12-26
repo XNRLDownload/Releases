@@ -1,17 +1,41 @@
 {
     "schemaVersion":  2,
-    "sequence":  19,
-    "issuedAt":  1797604503145,
-    "expiresAt":  1805380503149,
+    "sequence":  20,
+    "issuedAt":  1798262105306,
+    "expiresAt":  1806038105306,
     "channel":  "stable",
     "keyId":  "release-p256-2026-01",
-    "version":  "1.1.24",
+    "version":  "1.1.25",
     "downloadUrl":  "https://github.com/XNRLDownload/Releases/releases/latest/download/publish.zip",
-    "sha256":  "fffa83ed2a93a056214d25bba24e70d84154bd809e19897cadbdd44d18d2b51c",
-    "signature":  "829MZlLu654ZnxQPGyvUnIr9RHcGyerbsq6URswH552NUIGmiVcmO8gwLecZihcvMVRm8sRMn1vck//NoH9D/g==",
-    "signatureV2":  "3O76COIAshBuaJYxlSM3MTyRytV3mTiEc4yOPI9Md/tZ81JYRtLRsD/cUO412VWA5dRdUVAZQjeeUhSYsiRIKA==",
-    "changelog":  "XNRL 1.1.24: rebuilt Network Tuner with a free speed test and automatic fastest DNS, a new Devices page with an on-screen DPI notice, Overclocking and Autopilot in the Engines, rebuilt Tune, one Game Mode screen, and many fixes.",
+    "sha256":  "9b72d5501001b9143a1dce8b8c038692647fff2ca799e17112da51ca14d31d87",
+    "signature":  "vcP6BnN/q+h3chlNmqZ1AwGdtZ8bqpyl4ifCl4fEdWQToTxHo8PR+4pyQgpCabauDTLCq1xsCn62kdG55NYI4A==",
+    "signatureV2":  "J8HUBLaiklEqU8p4LhGoZZUH1IucPuBEc8beOHN/1RYUmF3mW/y/FX1KXSdB3KzJsaEarI7AuBhgozVSq6FWZg==",
+    "changelog":  "XNRL 1.1.25: simpler engines with one level each, one Select button for Game Mode, one page for everything that starts, monitor settings and battery levels in Devices, 292 known games, and hundreds of corrected tweaks and fixes.",
     "history":  [
+                    {
+                        "version":  "1.1.25",
+                        "date":  "2026-12-26",
+                        "changes":  [
+                                        "Simpler engines: CPU, GPU, Memory, Network, Service Tuner and Autopilot, each Off, Balanced or Performance. What used to be extra switches is built into the level, and all engines share one start time.",
+                                        "Game Booster has one Select button: compare the modes, pick one and play. The mode sets the engines for that game and puts your own settings back when it closes.",
+                                        "Startup Manager is the one page for everything XNRL starts: startup scripts, engines, crosshair, spare device cleanup, button remapping, fan curves and Guardian. Startup scripts run at Windows start again.",
+                                        "When a game closes, every setting is checked and put back, notifications and Windows Update included, also after a crash. If notifications stayed off since an older version, use Fixes \u003e Restore Notifications once.",
+                                        "Every tweak was checked against Windows itself: harmful ones are gone and cleaned up at the next start, wrong undos are repaired, and a tweak that does not suit your PC says so.",
+                                        "Your screen\u0027s best picture in one click: sharpest resolution, fastest rate and full color on every screen, with a 15-second way back.",
+                                        "Devices: brightness, contrast and volume of your monitor, battery levels with one low-battery notice, pictures and real names for about 2,800 devices, and a USB connection check.",
+                                        "Mouse Lab: newer Logitech, many ASUS, Glorious and Redragon mice, a report rate test that finds the best rate, presets you can share as a code, and settings for each game (XNRL Pro).",
+                                        "Click guard for worn mouse buttons and a two-step wheel guard (XNRL Pro), with a free double-click test that remembers its results.",
+                                        "XNRL knows 292 games, also in ordinary folders, each with its icon and banner, and Game Config covers eight more, among them Roblox, Warzone and League of Legends.",
+                                        "CPU Tune and GPU Tune find more, test the result in a game-like scene, and a saved GPU tune is checked again after a driver update.",
+                                        "The GPU engine keeps your game\u0027s picture on the short way to the screen, desktop fans follow the processor while you play, and drives stay awake (XNRL Pro).",
+                                        "XNRL finds what quietly slows a PC: games started at low priority, an energy saver left on, memory below its rating, a monitor in the wrong socket, drives with problems, and old settings of other tools.",
+                                        "Undo works for everyone, also after a plan has ended: tweaks, power plans, Server Booster options and your original BIOS settings.",
+                                        "Driver Updates remembers its last scan, also after a restart, and lets you scan again any time.",
+                                        "Better translations, texts that fit in every language, and every page can be used with the keyboard and screen readers.",
+                                        "Help improve XNRL covers more if you have it on, such as what your devices say about themselves and, with XNRL Pro, settings tried while you play. Settings lists it all, and you can turn it off there.",
+                                        "1-Year Pass on the website: one payment for a year of XNRL Pro without automatic renewal. Existing plans stay as they are."
+                                    ]
+                    },
                     {
                         "version":  "1.1.24",
                         "date":  "2026-12-18",
@@ -398,6 +422,6 @@
                     },
     "release":  {
                     "keyId":  "release-p256-2026-01",
-                    "signature":  "+opq2WLAKye0h9zVQVvw3YjFjkJxmy9Cl6/udreq4iFdcSlOCLmBYdQEoJ2Yaxbfgj8L4d+Cz6EHxgqfwfKRiw=="
+                    "signature":  "7mbpyEE4Tsk2c5OxMWOVAQZW5/xAEZi4aI4u8RhYx4cXdxPvGUGK8DDt01C2H+nT0oG1UYwXLHa3cbPCXyFkfA=="
                 }
 }
