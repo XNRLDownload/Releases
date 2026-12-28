@@ -1,17 +1,32 @@
 {
     "schemaVersion":  2,
-    "sequence":  20,
-    "issuedAt":  1798262105306,
-    "expiresAt":  1806038105306,
+    "sequence":  21,
+    "issuedAt":  1798472672943,
+    "expiresAt":  1806248672943,
     "channel":  "stable",
     "keyId":  "release-p256-2026-01",
-    "version":  "1.1.25",
+    "version":  "1.1.26",
     "downloadUrl":  "https://github.com/XNRLDownload/Releases/releases/latest/download/publish.zip",
-    "sha256":  "9b72d5501001b9143a1dce8b8c038692647fff2ca799e17112da51ca14d31d87",
-    "signature":  "vcP6BnN/q+h3chlNmqZ1AwGdtZ8bqpyl4ifCl4fEdWQToTxHo8PR+4pyQgpCabauDTLCq1xsCn62kdG55NYI4A==",
-    "signatureV2":  "J8HUBLaiklEqU8p4LhGoZZUH1IucPuBEc8beOHN/1RYUmF3mW/y/FX1KXSdB3KzJsaEarI7AuBhgozVSq6FWZg==",
-    "changelog":  "XNRL 1.1.25: simpler engines with one level each, one Select button for Game Mode, one page for everything that starts, monitor settings and battery levels in Devices, 292 known games, and hundreds of corrected tweaks and fixes.",
+    "sha256":  "c7c5dfd9f82b0db5adde1062539c90f05c0254d93a99c3ec1aac8f7e1377f938",
+    "signature":  "jpEiajj+hMiX+GEqpFvicAZ7vAU/s+nS2PVK8s2JgtgR7wg0Vh0hX0TKFNnNU8kG9AvLOWjERSn3FeL3tc1EHg==",
+    "signatureV2":  "hCX8g0KtsYCW23MBEzZIKVq6ziqNSX7oL9VJls1dIRkdpHq/emRABron6MmRabWmyI6EyRNC6rYaQbyidsTFRA==",
+    "changelog":  "Stronger Engines and Game Mode presets, Performance Analytics across every engine session, direct game-core assignment in Core windows, major Devices expansion, safer IRQ routing recovery, live sales in the app, and 1-Year Pass at $34.99 / £29.99.",
     "history":  [
+                    {
+                        "version":  "1.1.26",
+                        "date":  "2026-12-28",
+                        "changes":  [
+                                        "Stronger Engines \u0026 Game Mode presets: Balanced and Performance do more across CPU, GPU, Network, and Service Tuner; Game Mode presets slow and pause up to 72 background programs (up from 15), ease background disk/graphics contention, and add steady Wi-Fi plus 83 paused scheduled task types in Match Mode presets.",
+                                        "Performance Analytics tracks every engine session automatically (even without Game Mode), with a new Engines section, modes compared, activity from 11 more areas of XNRL, game logos in after-game notices, FPS measurement defaulting off again for new users, and corrected privacy wording.",
+                                        "Set a game\u0027s cores directly inside Core Reservation and Core-to-Core Latency (up to 16 games) instead of Task Manager; applies immediately to running games and remembers assignments for Service Tuner.",
+                                        "Animated When it works timeline on the Engines page highlights and animates smoothly when a game launches.",
+                                        "Interrupt Routing \u0026 MSI fixes: applying routing a second time keeps your original pre-XNRL snapshot so Reset always restores Windows defaults; added hybrid core policy, Keep valid existing pins, conflict banner, Verify Pins, background CPU Sets avoiding pinned IRQ cores, and MSI Code 10/12/43 one-click restore.",
+                                        "Restore Notifications rebuilt as a complete repair that restores Windows notification services and tells you clearly when a restart is needed.",
+                                        "Massive Devices expansion: 165 more supported mice, 457 more device photos (1,022 total), real maker photos behind keyboard/controller tests, XNRL Glow, Lights out, Pointer Fence, Steady Link, Wheel click guard, Key guard, Key repeat, Combo Check, True Speed, Clear Path, Pad Link, Xbox button controls, and Twin Check.",
+                                        "Live sales and offers inside the app (yielding cleanly so prompts never stack), Silk Black wallpaper, Two clear plans (Free and XNRL Pro 1-Year Pass), and 1-Year Pass lowered to $34.99 / £29.99.",
+                                        "Tune\u0027s all-core load ends automatically if interrupted; Windows.old clean-up shows real progress and stops right away on Cancel; expanded Guardian PCI driver and drift checks; AMD Radeon Display \u0026 Idle Latency Tuning (Pro, AMD Radeon only; simulated-tested)."
+                                    ]
+                    },
                     {
                         "version":  "1.1.25",
                         "date":  "2026-12-26",
@@ -422,6 +437,6 @@
                     },
     "release":  {
                     "keyId":  "release-p256-2026-01",
-                    "signature":  "7mbpyEE4Tsk2c5OxMWOVAQZW5/xAEZi4aI4u8RhYx4cXdxPvGUGK8DDt01C2H+nT0oG1UYwXLHa3cbPCXyFkfA=="
+                    "signature":  "twBjlgNaUJ5sjTEARqutkPfUIJ9AR3d7b429pf4LbzTNEfrwfbFboEukpibhIXIY1dZTdIs0jdqMGhXpKFg/hg=="
                 }
 }
