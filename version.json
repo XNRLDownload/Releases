@@ -1,17 +1,28 @@
 {
     "schemaVersion":  2,
-    "sequence":  21,
-    "issuedAt":  1798472672943,
-    "expiresAt":  1806248672943,
+    "sequence":  22,
+    "issuedAt":  1798654681362,
+    "expiresAt":  1806430681362,
     "channel":  "stable",
     "keyId":  "release-p256-2026-01",
-    "version":  "1.1.26",
+    "version":  "1.1.27",
     "downloadUrl":  "https://github.com/XNRLDownload/Releases/releases/latest/download/publish.zip",
-    "sha256":  "c7c5dfd9f82b0db5adde1062539c90f05c0254d93a99c3ec1aac8f7e1377f938",
-    "signature":  "jpEiajj+hMiX+GEqpFvicAZ7vAU/s+nS2PVK8s2JgtgR7wg0Vh0hX0TKFNnNU8kG9AvLOWjERSn3FeL3tc1EHg==",
-    "signatureV2":  "hCX8g0KtsYCW23MBEzZIKVq6ziqNSX7oL9VJls1dIRkdpHq/emRABron6MmRabWmyI6EyRNC6rYaQbyidsTFRA==",
-    "changelog":  "Stronger Engines and Game Mode presets, Performance Analytics across every engine session, direct game-core assignment in Core windows, major Devices expansion, safer IRQ routing recovery, live sales in the app, and 1-Year Pass at $34.99 / £29.99.",
+    "sha256":  "694e083ad275d0c0a84b0229f5f663d1f5fff71b5fa6a75611d55f62447f6385",
+    "signature":  "aWOy3zzWtJ3Fb1dGOhDVcFDJ1wN2BNBIe1KfteZ+rPn4JEw02puoeB/dXwpCBGrf80gi0BfaJSkXSpe6bwFp8A==",
+    "signatureV2":  "AWOkRQaOocFGX04QnRkP+EGl2VUZcjXXD8/e0hqbaNknYSUnVVIY2sslloJ8wEUuEETRcEzBFVCRQQvz6au+mg==",
+    "changelog":  "The tutorial video in the app, giveaways you no longer miss, prizes that can arrive by themselves, and a fix for Fix Microsoft Store.",
     "history":  [
+                    {
+                        "version":  "1.1.27",
+                        "date":  "2026-12-30",
+                        "changes":  [
+                                        "Tutorial video: a pop-up with the video\u0027s own picture when it is out, for everyone and for people who join later. It stays on Home and in the guide window.",
+                                        "Giveaways: while one is open and you have not joined, XNRL reminds you each time you open it. Once you enter, it stops.",
+                                        "Giveaways show the video they are about, how many people win and how long is left, and every giveaway links to its rules.",
+                                        "Giveaway prizes can arrive by themselves: when a giveaway says so, winners are picked at random and get their XNRL Pro automatically after it ends.",
+                                        "Fix Microsoft Store no longer stops because of one setting Windows keeps locked. It finishes the repair and names exactly what Windows refused."
+                                    ]
+                    },
                     {
                         "version":  "1.1.26",
                         "date":  "2026-12-28",
@@ -437,6 +448,6 @@
                     },
     "release":  {
                     "keyId":  "release-p256-2026-01",
-                    "signature":  "twBjlgNaUJ5sjTEARqutkPfUIJ9AR3d7b429pf4LbzTNEfrwfbFboEukpibhIXIY1dZTdIs0jdqMGhXpKFg/hg=="
+                    "signature":  "Lv2F5qN4KcQ9BukOOapetSkVDySyX/6Ug6UUU99HOWF4xxjeJu1W77NwPtZykDUi9uziDAw4XtR9ls6xnEiWng=="
                 }
 }
